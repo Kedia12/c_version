@@ -1,0 +1,29 @@
+OBJECT DETECTION FOR IMG_5401
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 795
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=114 xmax=212 ymin=147 ymax=183
+Bounding box size : 99 x 37
+Center : (163, 165)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+Number of BLUE objects : 0

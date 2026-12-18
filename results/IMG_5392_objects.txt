@@ -1,0 +1,29 @@
+OBJECT DETECTION FOR IMG_5392
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 6850
+Size : MEDIUM
+Estimated shape : RECTANGLE-LIKE
+Bounding box : xmin=82 xmax=185 ymin=104 ymax=193
+Bounding box size : 104 x 90
+Center : (133, 148)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+Number of BLUE objects : 0

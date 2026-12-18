@@ -1,0 +1,29 @@
+OBJECT DETECTION FOR IMG_5396
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 7827
+Size : MEDIUM
+Estimated shape : RECTANGLE-LIKE
+Bounding box : xmin=93 xmax=205 ymin=85 ymax=172
+Bounding box size : 113 x 88
+Center : (149, 128)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+Number of BLUE objects : 0

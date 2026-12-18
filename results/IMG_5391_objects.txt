@@ -1,0 +1,29 @@
+OBJECT DETECTION FOR IMG_5391
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 3470
+Size : MEDIUM
+Estimated shape : IRREGULAR
+Bounding box : xmin=35 xmax=144 ymin=159 ymax=215
+Bounding box size : 110 x 57
+Center : (89, 187)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+Number of BLUE objects : 0

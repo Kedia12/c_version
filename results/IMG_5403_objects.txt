@@ -1,0 +1,38 @@
+OBJECT DETECTION FOR IMG_5403
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 7460
+Size : MEDIUM
+Estimated shape : CIRCLE-LIKE
+Bounding box : xmin=22 xmax=134 ymin=64 ymax=163
+Bounding box size : 113 x 100
+Center : (78, 113)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+OBJECT 1
+Color : BLUE
+Pixels : 2054
+Size : MEDIUM
+Estimated shape : IRREGULAR
+Bounding box : xmin=100 xmax=171 ymin=26 ymax=73
+Bounding box size : 72 x 48
+Center : (135, 49)
+
+Number of BLUE objects : 1

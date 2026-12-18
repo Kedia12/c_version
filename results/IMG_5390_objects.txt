@@ -1,0 +1,47 @@
+OBJECT DETECTION FOR IMG_5390
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 54
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=19 xmax=39 ymin=115 ymax=121
+Bounding box size : 21 x 7
+Center : (29, 118)
+
+OBJECT 2
+Color : RED
+Pixels : 1579
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=120 xmax=196 ymin=175 ymax=208
+Bounding box size : 77 x 34
+Center : (158, 191)
+
+Number of RED objects : 2
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+OBJECT 1
+Color : BLUE
+Pixels : 259
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=264 xmax=291 ymin=112 ymax=126
+Bounding box size : 28 x 15
+Center : (277, 119)
+
+Number of BLUE objects : 1

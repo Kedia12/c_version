@@ -1,0 +1,29 @@
+OBJECT DETECTION FOR IMG_5393
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+Number of RED objects : 0
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+OBJECT 1
+Color : BLUE
+Pixels : 4250
+Size : MEDIUM
+Estimated shape : CIRCLE-LIKE
+Bounding box : xmin=115 xmax=185 ymin=112 ymax=187
+Bounding box size : 71 x 76
+Center : (150, 149)
+
+Number of BLUE objects : 1

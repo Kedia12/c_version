@@ -1,0 +1,29 @@
+OBJECT DETECTION FOR IMG_5400
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 5096
+Size : MEDIUM
+Estimated shape : IRREGULAR
+Bounding box : xmin=34 xmax=135 ymin=51 ymax=134
+Bounding box size : 102 x 84
+Center : (84, 92)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+Number of BLUE objects : 0

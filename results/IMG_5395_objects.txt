@@ -1,0 +1,38 @@
+OBJECT DETECTION FOR IMG_5395
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 867
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=14 xmax=55 ymin=150 ymax=179
+Bounding box size : 42 x 30
+Center : (34, 164)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+OBJECT 1
+Color : BLUE
+Pixels : 410
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=249 xmax=279 ymin=102 ymax=121
+Bounding box size : 31 x 20
+Center : (264, 111)
+
+Number of BLUE objects : 1

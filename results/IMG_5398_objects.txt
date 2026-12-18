@@ -1,0 +1,38 @@
+OBJECT DETECTION FOR IMG_5398
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 655
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=154 xmax=188 ymin=23 ymax=50
+Bounding box size : 35 x 28
+Center : (171, 36)
+
+Number of RED objects : 1
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+OBJECT 1
+Color : BLUE
+Pixels : 3675
+Size : MEDIUM
+Estimated shape : IRREGULAR
+Bounding box : xmin=86 xmax=176 ymin=154 ymax=229
+Bounding box size : 91 x 76
+Center : (131, 191)
+
+Number of BLUE objects : 1

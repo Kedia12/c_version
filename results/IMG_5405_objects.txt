@@ -1,0 +1,47 @@
+OBJECT DETECTION FOR IMG_5405
+Image size : 300 x 300
+
+============================================
+RED OBJECTS
+============================================
+
+OBJECT 1
+Color : RED
+Pixels : 1156
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=61 xmax=116 ymin=12 ymax=45
+Bounding box size : 56 x 34
+Center : (88, 28)
+
+OBJECT 2
+Color : RED
+Pixels : 2080
+Size : MEDIUM
+Estimated shape : IRREGULAR
+Bounding box : xmin=134 xmax=271 ymin=184 ymax=228
+Bounding box size : 138 x 45
+Center : (202, 206)
+
+Number of RED objects : 2
+
+============================================
+GREEN OBJECTS
+============================================
+
+Number of GREEN objects : 0
+
+============================================
+BLUE OBJECTS
+============================================
+
+OBJECT 1
+Color : BLUE
+Pixels : 626
+Size : SMALL
+Estimated shape : IRREGULAR
+Bounding box : xmin=154 xmax=209 ymin=19 ymax=45
+Bounding box size : 56 x 27
+Center : (181, 32)
+
+Number of BLUE objects : 1
